@@ -196,85 +196,53 @@ class DeiviTechAI {
   }
   
   async getAIResponse(input) {
-    // Tenta usar API NVIDIA se configurada
-    if (window.NVIDIA_API_KEY && !window.NVIDIA_API_KEY.includes('sua-chave')) {
-      try {
-        return await this.callNVIDIA(input);
-      } catch (e) {
-        console.log('NVIDIA API error, falling back to local:', e);
-      }
-    }
-    
-    // Fallback: respostas locais inteligentes
     return this.getLocalResponse(input);
   }
-  
-  async callNVIDIA(prompt) {
-    const response = await fetch('https://api.nvidia.com/v1/llm/llama-3.1b/infer', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Authorization': `Bearer ${window.NVIDIA_API_KEY}`
-      },
-      body: JSON.stringify({
-        model: 'llama-3.1b',
-        prompt: `Você é o DeiviTech, assistente de tecnologia. Responda em português de forma direta e útil.\n\nUsuário: ${prompt}\n\nDeiviTech:`,
-        max_tokens: 300,
-        temperature: 0.7
-      })
-    });
-    
-    if (!response.ok) throw new Error('API Error');
-    const data = await response.json();
-    return data.text || data.result || 'Resposta recebida.';
-  }
-  
+
   getLocalResponse(input) {
     const lower = input.toLowerCase();
-    
-    // Detecta intenção
+
     if (lower.includes('lent') || lower.includes('devagar') || lower.includes('lento')) {
-      return 'Lentidão no PC geralmente é causada por: HD cheio, poucos GB livres, vírus, muitos programas na inicialização, pouca RAM ou memória virtual mal configurada. Posso fazer uma formatação limpa ou otimização completa. Quer que eu te ajude?';
+      return 'Lentidão no PC geralmente é causada por: HD cheio, pouco espaço livre, muitos programas na inicialização, pouca RAM ou atualizações pendentes. Na DeiviTech a formatação é feita com método próprio: você escolhe o que quer no sistema, eu preparo a instalação sob medida, aplico otimizações e deixo o PC mais rápido sem perder funcionalidades que você precisa. Quer ver qual forma faz mais sentido para o seu uso?';
     }
-    
+
     if (lower.includes('tela azul') || lower.includes('bsod') || lower.includes('erro')) {
-      return 'Tela azul pode ser problema de hardware (memória RAM, HD) ou drivers desatualizados/corrompidos. Posso rodar diagnósticos para identificar a causa exata. Me mande mais detalhes do erro.';
+      return 'Tela azul pode indicar problema de hardware, drivers ou atualização conflitante. Faço diagnóstico primeiro, indico as opções claras e só depois executo o que você aprovou.';
     }
-    
+
     if (lower.includes('não liga') || lower.includes('desliga') || lower.includes('deslig')) {
-      return 'PC que não liga ou desliga sozinho pode ter problema na fonte, placa-mãe, superaquecimento ou RAM mal encaixada. Vou precisar ver o equipamento para fazer diagnóstico preciso.';
+      return 'PC que não liga ou desliga sozinho pode ter causa em fonte, placa-mãe, superaquecimento ou RAM mal encaixada. Faço diagnóstico técnico, explico o que está acontecendo e você decide o melhor caminho.';
     }
-    
-    if (lower.includes('vírus') || lower.includes('malware') || lower.includes('travando') || lower.includes('trav') || lower.includes('malware')) {
-      return 'Vírus e malwares causam lentidão e travamentos. Posso fazer uma limpeza profunda com ferramentas profissionais e formatar se necessário. Seus dados ficam protegidos com backup primeiro.';
+
+    if (lower.includes('vírus') || lower.includes('malware') || lower.includes('travando') || lower.includes('trav')) {
+      return 'Vírus e malwares causam lentidão e risco aos dados. Na DeiviTech uso método próprio de limpeza e formatação limpa: backup primeiro, remoção da sujeira, sistema reinstalado do zero e ajustes finais conforme o que você usa no dia a dia.';
     }
-    
-    if (lower.includes('upgrade') || lower.includes('sdd') || lower.includes('ram') || lower.includes('memória') || lower.includes('memoria') || lower.includes('placa')) {
-      return 'Upgrade é a melhor forma de dar vida nova ao PC! Posso instalar SSD NVMe para boot em segundos, expandir RAM para multitarefa, ou colocar placa de vídeo melhor. Me diz seu orçamento e uso atual.';
+
+    if (lower.includes('upgrade') || lower.includes('ssd') || lower.includes('ram') || lower.includes('memória') || lower.includes('memoria') || lower.includes('placa')) {
+      return 'Upgrade pode deixar o PC muito mais rápido, mas depende do seu uso. Posso indicar SSD, RAM ou ajustes mais certeiros para seu orçamento e necessidade, depois executo a instalação e verifico o resultado.';
     }
-    
+
     if (lower.includes('formata') || lower.includes('windows') || lower.includes('reinst')) {
-      return 'Formatação limpa resolve maioria dos problemas de lentidão e travamento. Faço com backup dos seus dados primeiro, instalação completa do Windows e todos os drivers. Geralmente leva 2-3 horas.';
+      return 'Faço formatação com método próprio: você escolhe o sistema e os programas que quer ter; eu preparo tudo, faço backup seguro, reinstalo, configuro drivers e otimizo o sistema para o seu uso. Quer agendar ou tirar dúvidas pelo WhatsApp?';
     }
-    
+
     if (lower.includes('preço') || lower.includes('quanto') || lower.includes('custo') || lower.includes('valor')) {
-      return 'Meus serviços começam em R$ 25 (otimização) e R$ 50 (formatação). Upgrade de hardware é por peça + mão de obra. Quer um orçamento específico? Me descreva o problema.';
+      return 'Meus serviços começam em R$ 25 (otimização) e R$ 100 (formatação completa). Upgrade de hardware é sob consulta, pois depende do equipamento e peça. Quer um orçamento específico? Me descreva o problema.';
     }
-    
+
     if (lower.includes('whatsapp') || lower.includes('contato') || lower.includes('falar') || lower.includes('agendar')) {
-      return 'Pode me chamar no WhatsApp! (75) 98123-1019. É mais rápido para agendar e tirar dúvidas. Geralmente respondo em minutos durante o horário comercial.';
+      return 'Pode me chamar no WhatsApp! (75) 98123-1019. É mais rápido para agendar, explicar o problema e receber orientação personalizada.';
     }
-    
+
     if (lower.includes('notebook') || lower.includes('laptop')) {
-      return 'Trabalho com notebooks também! Faço limpeza interna, troca de pasta térmica, upgrade de SSD/RAM, formatação e resolução de problemas específicos de notebooks.';
+      return 'Atendo notebooks também: limpeza interna, troca de pasta térmica, upgrade de SSD/RAM, formatação e diagnósticos específicos para notebook.';
     }
-    
+
     if (lower.includes('celular') || lower.includes('smartphone') || lower.includes('android') || lower.includes('iphone')) {
-      return 'Celulares também! Faço manutenção básica (tela, bateria, conector), otimização Android e até apps personalizados. Quer saber mais?';
+      return 'Celulares fazem parte do atendimento: manutenção básica, otimização Android e apps personalizados para o seu uso.';
     }
-    
-    // Resposta genérica
-    return 'Entendi sua dúvida! Para te ajudar melhor, me conta: qual é o modelo do seu PC ou notebook? E há quanto tempo está com esse problema? Assim posso dar uma orientação mais precisa.';
+
+    return 'Entendi sua dúvida! Para te ajudar melhor, me conta: qual é o modelo do seu PC ou notebook? E há quanto tempo está com esse problema? Assim posso orientar você com precisão.';
   }
 }
 

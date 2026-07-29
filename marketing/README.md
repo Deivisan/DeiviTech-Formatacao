@@ -133,7 +133,7 @@ Fazer upload de TODOS no NotebookLM antes de gerar cards/slides:
 - [ ] **Exemplos reais** usados (HD WD-WXU1CA1L1134 e/ou Diagnostico-Mel)
 - [ ] **Sistema indicações** documentado (R$ 10 ambos ganham)
 - [ ] **Preços validados** contra `formatacao.html`/`hardware.html` (sem contradições)
-- [ ] **CTA WhatsApp** com mensagem pré-formatada (número +55 75 99213-4212)
+- [ ] **CTA WhatsApp** com mensagem pré-formatada (número +55 75 98123-1019)
 
 ---
 

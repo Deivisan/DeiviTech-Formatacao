@@ -63,5 +63,5 @@ Quando o cliente chega no WhatsApp com a mensagem pronta, o script de atendiment
 > "🖥️ SEU NOTEBOOK ESTÁ LENTO?  
 > Análise IA GRATUITA em 10 minutos  
 > 📍 Feira de Santana/BA  
-> 📲 [QR CODE] ou wa.me/5575992134212  
+> 📲 [QR CODE] ou wa.me/5575981231019  
 > DeiviTech - Performance que você merece"

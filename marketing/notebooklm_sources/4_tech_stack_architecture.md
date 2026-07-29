@@ -30,7 +30,7 @@ A ferramenta em `analise.html` usa APIs reais do navegador:
 *   **Gráficos:** Chart.js para visualizações interativas (barras CrystalDiskMark)
 *   **Vídeo Frames:** `<video>` tags com controles nativos (mostra testes rodando)
 *   **Timestamp Dinâmico:** JavaScript `new Date().toLocaleString('pt-BR')` no footer
-*   **Botão WhatsApp:** Link `wa.me/5575992134212?text=` com mensagem pré-formatada
+*   **Botão WhatsApp:** Link `wa.me/5575981231019?text=` com mensagem pré-formatada
 
 ### Processo de Deploy
 1.  Técnico roda testes no PC do cliente

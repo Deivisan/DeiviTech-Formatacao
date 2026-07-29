@@ -114,7 +114,7 @@ navigator.userAgent  // Detecta Windows 10/11, Linux, macOS, Android, iOS
 // WebGL UNMASKED_RENDERER_WEBGL extension
 const debugInfo = gl.getExtension('WEBGL_debug_renderer_info');
 const renderer = gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL);
-// Exemplo: "NVIDIA GeForce GTX 1660"
+// Exemplo: "AMD Radeon Graphics / Intel Iris Xe"
 ```
 
 #### `detectStorage()` ✅

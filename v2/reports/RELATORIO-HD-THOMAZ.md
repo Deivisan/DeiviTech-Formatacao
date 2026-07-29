@@ -77,7 +77,7 @@ Este HD apresenta **683.417 ciclos de carga** (load cycles). Isso significa que 
 ---
 
 **Contato: DeiviTech**
-- WhatsApp: (75) 99213-4212
+- WhatsApp: (75) 98123-1019
 - Local: Feira de Santana, BA
 
 *Assinatura: _________________*
