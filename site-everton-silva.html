@@ -15,14 +15,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #6366f1;
-            --primary-dark: #4f46e5;
-            --secondary: #ec4899;
-            --accent: #f59e0b;
+            --primary: #36e0ff;
+            --primary-dark: #0090b8;
+            --secondary: #00ff88;
+            --accent: #00ff88;
             --dark: #0f172a;
-            --light: #f8fafc;
-            --gray: #64748b;
-            --success: #22c55e;
+            --light: #16162a;
+            --gray: #9898b0;
+            --success: #25d366;
             --gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
             --shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
             --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
@@ -41,8 +41,8 @@
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             line-height: 1.6;
-            color: var(--dark);
-            background: var(--light);
+            color: #f5f5fc;
+            background: #080810;
             overflow-x: hidden;
         }
 
@@ -53,9 +53,9 @@
             left: 0;
             right: 0;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(8, 8, 16, 0.95);
             backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
             transition: all 0.3s ease;
         }
 
@@ -85,7 +85,7 @@
 
         .nav-links a {
             text-decoration: none;
-            color: var(--dark);
+            color: #f5f5fc;
             font-weight: 500;
             transition: color 0.3s;
             position: relative;
@@ -132,7 +132,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #062a33 0%, #0a4556 100%);
             position: relative;
             overflow: hidden;
             padding-top: 80px;
@@ -167,7 +167,7 @@
         }
 
         .hero h1 span {
-            color: #fbbf24;
+            color: #00ff88;
         }
 
         .hero p {
@@ -253,7 +253,7 @@
         /* Features Section */
         .features {
             padding: 6rem 2rem;
-            background: white;
+            background: #080810;
         }
 
         .container {
@@ -295,7 +295,7 @@
             border-radius: 20px;
             text-align: center;
             transition: all 0.3s;
-            border: 1px solid rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         .feature-card:hover {
@@ -329,7 +329,7 @@
         /* About Section */
         .about {
             padding: 6rem 2rem;
-            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            background: #0f0f1a;
         }
 
         .about-grid {
@@ -343,7 +343,7 @@
             font-size: 2.5rem;
             font-weight: 800;
             margin-bottom: 1.5rem;
-            color: var(--dark);
+            color: #f5f5fc;
         }
 
         .about-content p {
@@ -397,7 +397,7 @@
         /* Pricing Section */
         .pricing {
             padding: 6rem 2rem;
-            background: white;
+            background: #080810;
         }
 
         .pricing-card {
@@ -437,7 +437,7 @@
         .pricing-badge {
             display: inline-block;
             background: var(--secondary);
-            color: white;
+            color: #000;
             padding: 0.5rem 1.5rem;
             border-radius: 50px;
             font-size: 0.875rem;
@@ -495,7 +495,7 @@
         }
 
         .testimonial-card {
-            background: white;
+            background: #0f0f1a;
             padding: 2rem;
             border-radius: 20px;
             box-shadow: var(--shadow-sm);
@@ -523,7 +523,7 @@
             align-items: center;
             justify-content: center;
             font-weight: 700;
-            color: white;
+            color: #052028;
         }
 
         .author-info h4 {
@@ -539,9 +539,9 @@
         /* CTA Section */
         .cta-section {
             padding: 6rem 2rem;
-            background: var(--gradient);
+            background: #0f0f1a;
             text-align: center;
-            color: white;
+            color: #f5f5fc;
             position: relative;
             overflow: hidden;
         }
@@ -714,14 +714,14 @@
             <h1>Transforme Seu <span>Negócio</span> Hoje!</h1>
             <p>Soluções profissionais de alta qualidade para impulsionar seus resultados. Especialista dedicado ao seu sucesso.</p>
             <div class="cta-group">
-                <a href="https://wa.me/5575981231019?text=Olá!%20Tenho%20interesse%20no%20serviço%20de%20$70!" class="btn-primary" target="_blank">
+                <a href="https://wa.me/5575981231019?text=Olá!%20Tenho%20interesse%20no%20serviço%20de%20R$%2070!" class="btn-primary" target="_blank">
                     🛒 Compre Agora
                 </a>
                 <a href="#sobre" class="btn-secondary">Saiba Mais</a>
             </div>
             <div class="price-tag">
                 <span>Apenas</span>
-                $70
+                R$ 70
             </div>
         </div>
     </section>
@@ -808,7 +808,7 @@
             <div class="pricing-card fade-in">
                 <div class="pricing-badge">🔥 OFERTA ESPECIAL</div>
                 <h3>Pacote Completo</h3>
-                <div class="price">$70<span>/único</span></div>
+                <div class="price">R$ 70<span>/único</span></div>
                 <ul class="pricing-features">
                     <li>Serviço completo e profissional</li>
                     <li>Entrega em até 48 horas</li>
@@ -817,7 +817,7 @@
                     <li>Garantia de satisfação</li>
                     <li>Formato entregue conforme necessidade</li>
                 </ul>
-                <a href="https://wa.me/5575981231019?text=Olá!%20Quero%20comprar%20o%20serviço%20de%20$70!" class="btn-primary" target="_blank" style="width: 100%; justify-content: center;">
+                <a href="https://wa.me/5575981231019?text=Olá!%20Quero%20comprar%20o%20serviço%20de%20R$%2070!" class="btn-primary" target="_blank" style="width: 100%; justify-content: center;">
                     🛒 Comprar Agora
                 </a>
             </div>
@@ -870,8 +870,8 @@
     <section class="cta-section">
         <div class="container">
             <h2>Pronto para Começar?</h2>
-            <p>Não perca tempo! Clique no botão abaixo e garanta seu serviço por apenas $70. Vagas limitadas!</p>
-            <a href="https://wa.me/5575981231019?text=Olá!%20Tenho%20interesse%20no%20serviço%20de%20$70!%20Quero%20saber%20mais!" class="btn-primary" target="_blank" style="background: white; color: var(--primary);">
+            <p>Não perca tempo! Clique no botão abaixo e garanta seu serviço por apenas R$ 70. Vagas limitadas!</p>
+            <a href="https://wa.me/5575981231019?text=Olá!%20Tenho%20interesse%20no%20serviço%20de%20R$%2070!%20Quero%20saber%20mais!" class="btn-primary" target="_blank">
                 💬 Falar no WhatsApp Agora
             </a>
         </div>
@@ -903,7 +903,7 @@
     </footer>
 
     <!-- Floating WhatsApp -->
-    <a href="https://wa.me/5575981231019?text=Olá!%20Tenho%20interesse%20no%20serviço%20de%20$70!" class="float-whatsapp" target="_blank" title="Falar no WhatsApp">
+    <a href="https://wa.me/5575981231019?text=Olá!%20Tenho%20interesse%20no%20serviço%20de%20R$%2070!" class="float-whatsapp" target="_blank" title="Falar no WhatsApp">
         💬
     </a>
 
