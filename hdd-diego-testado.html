@@ -8,20 +8,21 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: 'Segoe UI', system-ui, sans-serif;
-            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            background: #080810;
             min-height: 100vh;
             padding: 20px;
+            color: #f5f5fc;
         }
         .container {
             max-width: 800px;
             margin: 0 auto;
-            background: white;
+            background: #16162a;
             border-radius: 24px;
             overflow: hidden;
             box-shadow: 0 25px 80px rgba(0,0,0,0.4);
         }
         .header {
-            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            background: linear-gradient(135deg, #062a33 0%, #0a4556 100%);
             color: white;
             padding: 40px;
             text-align: center;
@@ -43,24 +44,25 @@
             margin-bottom: 30px;
         }
         .spec-card {
-            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            background: #0f0f1a;
+            border: 1px solid rgba(255,255,255,0.08);
             padding: 24px;
             border-radius: 16px;
             text-align: center;
         }
         .spec-card .icon { font-size: 2.5em; margin-bottom: 10px; }
-        .spec-card .value { font-size: 1.8em; font-weight: 800; color: #1e3c72; }
-        .spec-card .label { font-size: 0.85em; color: #64748b; margin-top: 5px; }
+        .spec-card .value { font-size: 1.8em; font-weight: 800; color: #f5f5fc; }
+        .spec-card .label { font-size: 0.85em; color: #9898b0; margin-top: 5px; }
         
         .smart-status {
-            background: #ecfdf5;
-            border: 2px solid #10b981;
+            background: rgba(0,255,136,0.08);
+            border: 2px solid #00ff88;
             border-radius: 16px;
             padding: 24px;
             margin-bottom: 30px;
         }
         .smart-status h3 {
-            color: #10b981;
+            color: #00ff88;
             display: flex;
             align-items: center;
             gap: 10px;
@@ -73,22 +75,23 @@
             gap: 15px;
         }
         .smart-item {
-            background: white;
+            background: #16162a;
             padding: 15px;
             border-radius: 10px;
             text-align: center;
         }
-        .smart-item .label { font-size: 0.8em; color: #64748b; }
-        .smart-item .value { font-weight: 700; color: #1e3c72; }
-        .smart-item .value.good { color: #10b981; }
+        .smart-item .label { font-size: 0.8em; color: #9898b0; }
+        .smart-item .value { font-weight: 700; color: #f5f5fc; }
+        .smart-item .value.good { color: #00ff88; }
         
         .performance {
-            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            background: #0f0f1a;
+            border: 1px solid rgba(54,224,255,0.2);
             border-radius: 16px;
             padding: 24px;
             margin-bottom: 30px;
         }
-        .performance h3 { color: #92400e; margin-bottom: 15px; font-size: 1.3em; }
+        .performance h3 { color: #36e0ff; margin-bottom: 15px; font-size: 1.3em; }
         .perf-bars { display: flex; flex-direction: column; gap: 15px; }
         .perf-bar {
             display: flex;
@@ -99,31 +102,32 @@
         .perf-bar .bar {
             flex: 1;
             height: 28px;
-            background: rgba(255,255,255,0.5);
+            background: rgba(255,255,255,0.08);
             border-radius: 14px;
             overflow: hidden;
         }
         .perf-bar .fill {
             height: 100%;
-            background: linear-gradient(90deg, #f59e0b, #d97706);
+            background: linear-gradient(90deg, #36e0ff, #0090b8);
             border-radius: 14px;
             display: flex;
             align-items: center;
             justify-content: flex-end;
             padding-right: 15px;
-            color: white;
+            color: #000;
             font-weight: 700;
             font-size: 0.9em;
         }
         .perf-bar .fill.cache {
-            background: linear-gradient(90deg, #8b5cf6, #7c3aed);
+            background: linear-gradient(90deg, #36e0ff, #0090b8);
             width: 99%;
         }
         
         .price-section {
             text-align: center;
             padding: 30px;
-            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            background: linear-gradient(135deg, #062a33, #0a4556);
+            border: 1px solid rgba(54,224,255,0.3);
             border-radius: 16px;
             color: white;
             margin-bottom: 30px;
@@ -131,7 +135,6 @@
         .price-section .label { font-size: 1.2em; opacity: 0.9; }
         .price-section .price { font-size: 3.5em; font-weight: 800; margin: 15px 0; }
         .price-section .price small { font-size: 0.4em; opacity: 0.8; }
-        .price-section .old-price { text-decoration: line-through; opacity: 0.7; }
         
         .btn-whatsapp {
             display: block;
@@ -153,28 +156,28 @@
         .footer {
             text-align: center;
             padding: 30px;
-            background: #f8fafc;
-            color: #64748b;
+            background: #0f0f1a;
+            color: #5a5a70;
         }
         .footer .brand { font-size: 1.5em; margin-bottom: 10px; }
         
         .test-list {
-            background: #f8fafc;
+            background: #0f0f1a;
             border-radius: 16px;
             padding: 24px;
             margin-bottom: 30px;
         }
-        .test-list h3 { color: #1e3c72; margin-bottom: 15px; }
+        .test-list h3 { color: #f5f5fc; margin-bottom: 15px; }
         .test-list ul { list-style: none; }
         .test-list li {
             padding: 10px 0;
-            border-bottom: 1px solid #e2e8f0;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
             display: flex;
             align-items: center;
             gap: 10px;
         }
         .test-list li:last-child { border-bottom: none; }
-        .test-list .check { color: #10b981; font-size: 1.2em; }
+        .test-list .check { color: #00ff88; font-size: 1.2em; }
     </style>
 </head>
 <body>
@@ -284,7 +287,6 @@
             <div class="price-section">
                 <div class="label">Valor</div>
                 <div class="price">R$ 50<small>,00</small></div>
-                <div class="old-price">De: R$ 100,00</div>
             </div>
             
             <!-- Botão -->
@@ -292,7 +294,7 @@
                 📱 Falar no WhatsApp
             </a>
             
-            <p style="text-align: center; margin-top: 20px; color: #64748b;">
+            <p style="text-align: center; margin-top: 20px; color: #9898b0;">
                 🚚 Entrega: Retirar no local ou Uber (custo cliente)<br>
                 🛡️ Garantia: 30 dias
             </p>
