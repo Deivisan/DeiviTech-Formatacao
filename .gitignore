@@ -71,3 +71,8 @@ mcp/notebooklm-mcp/.venv/
 marketing/generated/Gemini_Generated_*
 *.ai
 *.psd
+# Arquivos grandes - nao versionar no repo do site
+*.pdf
+*.pptx
+*.zip
+*.enc
