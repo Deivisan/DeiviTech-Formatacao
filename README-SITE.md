@@ -40,7 +40,7 @@ Acesse: http://localhost:8080/site-everton-silva.html
 - 📱 **100% Responsivo**: Mobile-first, media queries
 - 💬 **WhatsApp Integrado**: 6 links para (75) 98123-1019
 - 🛒 **Botão "Compre Agora"**: Destaque com animação pulse
-- 💰 **Preço $70**: Destacado em múltiplos locais
+- 💰 **Preço R$ 70**: Destacado em múltiplos locais
 - 🎯 **SEO Otimizado**: Meta tags, Open Graph
 - ⚡ **Performance**: CSS inline, fontes otimizadas
 - 🔒 **Segurança**: HTTPS nos links
@@ -60,7 +60,7 @@ Acesse: http://localhost:8080/site-everton-silva.html
 ✅ JavaScript funcional
 ✅ Meta tags SEO
 ✅ Links WhatsApp configurados
-✅ Preço $70 destacado
+✅ Preço R$ 70 destacado
 
 ## 🎨 Cores Utilizadas
 
@@ -81,6 +81,6 @@ Acesse: http://localhost:8080/site-everton-silva.html
 ---
 
 **Cliente:** Everton Silva
-**Preço:** $70
+**Preço:** R$ 70
 **WhatsApp:** (75) 98123-1019
 **Status:** ✅ Pronto para produção
