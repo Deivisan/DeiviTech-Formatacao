@@ -139,9 +139,9 @@ function initFooter() {
 }
 
 // ============================================
-// Chat IA - Assistente DeiviTech
+// Assistente por palavra-chave (FAQ) - DeiviTech
 // ============================================
-class DeiviTechAI {
+class DeiviTechAssistant {
   constructor() {
     this.chatWindow = document.getElementById('chatWindow');
     this.chatInput = document.getElementById('chatInput');
@@ -180,7 +180,7 @@ class DeiviTechAI {
     // Loading
     this.addMessage('Pensando... 🤔', 'assistant');
     
-    // Resposta da IA
+    // Resposta do FAQ
     try {
       const response = await this.getAIResponse(text);
       const lastMsg = this.chatWindow.querySelector('.message.assistant:last-child');
